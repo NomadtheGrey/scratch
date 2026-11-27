@@ -24,8 +24,8 @@ public class Inventory : MonoBehaviour
     {
         items.Add(itemToAdd);
         itemToAdd.gameObject.transform.parent = myPlayer.transform;
-        itemToAdd.gameObject.rigidbody.useGravity = false;
-        itemToAdd.gameObject.collider.enabled = false;
+        itemToAdd.gameObject.GetComponent<Rigidbody>().useGravity = false;
+        itemToAdd.gameObject.GetComponent<Collider>().enabled = false;
         //itemToAdd.gameObject.SetActive(false);
     }
 
