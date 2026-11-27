@@ -1,0 +1,51 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2008
+
+Project("{A53F4CEE-63E4-F783-B0D8-DDED8760CFBA}") = "Scratch", "Assembly-CSharp-firstpass.csproj", "{6F1A3682-B7EE-EDF4-7F5E-F8F64FD749E8}"
+EndProject
+Project("{A53F4CEE-63E4-F783-B0D8-DDED8760CFBA}") = "Scratch", "Assembly-CSharp.csproj", "{8885CFC3-33C4-48B6-8B52-F02F804A084E}"
+EndProject
+Project("{A53F4CEE-63E4-F783-B0D8-DDED8760CFBA}") = "Scratch", "Assembly-UnityScript-firstpass.unityproj", "{00272E9E-6DC5-CE8E-496B-E1EF4C7E9AE6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F1A3682-B7EE-EDF4-7F5E-F8F64FD749E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F1A3682-B7EE-EDF4-7F5E-F8F64FD749E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F1A3682-B7EE-EDF4-7F5E-F8F64FD749E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F1A3682-B7EE-EDF4-7F5E-F8F64FD749E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8885CFC3-33C4-48B6-8B52-F02F804A084E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8885CFC3-33C4-48B6-8B52-F02F804A084E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8885CFC3-33C4-48B6-8B52-F02F804A084E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8885CFC3-33C4-48B6-8B52-F02F804A084E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00272E9E-6DC5-CE8E-496B-E1EF4C7E9AE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00272E9E-6DC5-CE8E-496B-E1EF4C7E9AE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00272E9E-6DC5-CE8E-496B-E1EF4C7E9AE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00272E9E-6DC5-CE8E-496B-E1EF4C7E9AE6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+									GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+		Policies = $0
+		$0.TextStylePolicy = $1
+		$1.inheritsSet = null
+		$1.scope = text/x-csharp
+		$0.CSharpFormattingPolicy = $2
+		$2.inheritsSet = Mono
+		$2.inheritsScope = text/x-csharp
+		$2.scope = text/x-csharp
+		$0.TextStylePolicy = $3
+		$3.FileWidth = 120
+		$3.TabWidth = 4
+		$3.EolMarker = Unix
+		$3.inheritsSet = Mono
+		$3.inheritsScope = text/plain
+		$3.scope = text/plain
+	EndGlobalSection
+
+EndGlobal
